@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Temporary output
+temp_pages/
+uploads/
+reports/
+
+# Database
+database/*.db
+
+# ML model
+models/*.pkl
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
