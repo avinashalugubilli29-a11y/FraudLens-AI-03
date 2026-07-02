@@ -1,0 +1,74 @@
+[
+  {
+    "filename": " Aadhar.jpeg",
+    "document_type": "AADHAAR",
+    "fraud_score": 22.0,
+    "risk_level": "MEDIUM",
+    "sha256": "2bab3388b6e7",
+    "timestamp": "2026-06-30 16:19:57"
+  },
+  {
+    "filename": "Afreen-AADHAR.pdf",
+    "document_type": "AADHAAR",
+    "fraud_score": 100.0,
+    "risk_level": "CRITICAL",
+    "sha256": "bc6c81f4f577",
+    "timestamp": "2026-06-30 16:26:43"
+  },
+  {
+    "filename": " hi.jpg",
+    "document_type": "PAN",
+    "fraud_score": 100.0,
+    "risk_level": "CRITICAL",
+    "sha256": "b3e98aa05fe3",
+    "timestamp": "2026-06-30 16:29:20"
+  },
+  {
+    "filename": "WhatsApp Image 2026-06-29 at 08.04.01.jpeg",
+    "document_type": "PAN",
+    "fraud_score": 32.0,
+    "risk_level": "MEDIUM",
+    "sha256": "61231615f150",
+    "timestamp": "2026-06-30 16:29:38"
+  },
+  {
+    "filename": "Screenshot 2026-06-29 at 11.57.20\u202fAM.png",
+    "document_type": "AADHAAR",
+    "fraud_score": 62.0,
+    "risk_level": "HIGH",
+    "sha256": "ba8988e467e7",
+    "timestamp": "2026-06-30 16:30:06"
+  },
+  {
+    "filename": "14781933_04_2025.pdf",
+    "document_type": "SALARY_SLIP",
+    "fraud_score": 64.0,
+    "risk_level": "HIGH",
+    "sha256": "ce4b77b2db96",
+    "timestamp": "2026-06-30 16:30:24"
+  },
+  {
+    "filename": "14781933_12_2025.pdf",
+    "document_type": "SALARY_SLIP",
+    "fraud_score": 64.0,
+    "risk_level": "HIGH",
+    "sha256": "8fa437bb66b4",
+    "timestamp": "2026-06-30 16:40:10"
+  },
+  {
+    "filename": "education, pan, aadhar.pdf",
+    "document_type": "PAN",
+    "fraud_score": 72.0,
+    "risk_level": "CRITICAL",
+    "sha256": "f1542165a1dd",
+    "timestamp": "2026-07-01 08:06:32"
+  },
+  {
+    "filename": "samples.png",
+    "document_type": "UNKNOWN",
+    "fraud_score": 0,
+    "risk_level": "LOW",
+    "sha256": "21671838f4e6",
+    "timestamp": "2026-07-02 12:30:28"
+  }
+]
